@@ -1,6 +1,6 @@
-![Dude Suite](https://github.com/x364e3ab6/DudeSuite/assets/73023058/8a1cd454-3e25-487d-a839-5f043c67bea5)
+
 <p align="center" width="100%">
-    <img width="33%" src="https://github.com/x364e3ab6/DudeSuite/assets/73023058/8a1cd454-3e25-487d-a839-5f043c67bea5"> 
+    ![Dude Suite](https://github.com/x364e3ab6/DudeSuite/assets/73023058/8a1cd454-3e25-487d-a839-5f043c67bea5)
 </p>
 &emsp;&emsp;Dude Suite（Dude Suite Web Security Tools）是一款集成化的Web渗透测试工具集，工具集成了在Web渗透测试活动中使用常见得测试手段及功能插件，可高效地完成对Web应用程序的安全风险测试及漏洞验证。 使用者可依据自身对渗透测试技术及漏洞的理解使用DudeSuite进行测试工作，相比起全自动化的扫描器及批量化脚本Dude Suite更注重于对漏洞风险的复现及验证的过程。
 
