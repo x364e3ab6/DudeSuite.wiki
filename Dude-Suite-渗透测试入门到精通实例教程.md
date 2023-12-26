@@ -1,3 +1,6 @@
+<p align="center">
+    <img src="https://github.com/x364e3ab6/DudeSuite/assets/73023058/8a1cd454-3e25-487d-a839-5f043c67bea5"> 
+</p>
 
 <p align="center" width="100%">
     ![Dude Suite](https://github.com/x364e3ab6/DudeSuite/assets/73023058/8a1cd454-3e25-487d-a839-5f043c67bea5)
